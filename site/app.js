@@ -90,7 +90,7 @@ function cover(){
   <figure><canvas id="dish" role="img" aria-label="Drawings of two adult C. elegans facing each other."></canvas>
   <figcaption><span class="w7">Worm 7</span><span class="w8">Worm 8</span></figcaption></figure>
   <button id="begin" class="action">Inspect the path ${arrow}</button>
-  <footer>Brain maps from Witvliet et al., <i>Nature</i> (2021)</footer>`,'cover');
+  <footer><i>C. elegans</i> brain maps from Witvliet et al., <i>Nature</i> (2021)</footer>`,'cover');
   drawPlate($('dish'));$('begin').onclick=begin
 }
 function begin(){round=0;choices=[];deck=cases.slice();puzzle(false)}

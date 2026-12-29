@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-njeARmHVaUME9C79NJfufENu8WjbPtXRUkVRajCanKM=' 'sha256-/jqePN/X1lXD505sDKaICDXwHeE5EUZcmpmqhZ/ygqs=' 'sha256-DIae+216pM4usJNfSo2aUR+ajsCJl6kcp7HC9MpHtdg='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-njeARmHVaUME9C79NJfufENu8WjbPtXRUkVRajCanKM=' 'sha256-/jqePN/X1lXD505sDKaICDXwHeE5EUZcmpmqhZ/ygqs=' 'sha256-QuORJqVcjxVTTRJEdVJpK2FwHDH87ToAf3Sj463jT3Q='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf6eb">
 <meta name="description" content="Two worms, one merged brain map. Separate the neurons’ connections and check which worm has a complete path.">
 <link rel="canonical" href="https://0xbonson.github.io/which-worm/">
@@ -31,8 +31,6 @@ header{width:min(92%,1320px);margin:auto;padding:12px 0;border-bottom:1px solid 
 nav{gap:clamp(14px,3vw,42px);font-size:16px}
 .brand,#notes{gap:8px}
 .brand{font:24px F,Georgia,serif;letter-spacing:-.04em}
-.brand i,body:has(.cover) .brand span{display:none}
-body:has(.cover) .brand i{display:block;font-size:21px}
 h1,h2,h3,p,figure{margin:0}
 h1,h2,h3{font:normal 1em/1.08 F,Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
 .cover{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 69px);padding:30px 0 22px}
@@ -44,7 +42,7 @@ canvas{display:block;width:100%;height:auto}
 figcaption span{position:absolute;font:600 3.2cqw/1 Hand,cursive}
 .w7{top:18%;left:9%;transform:rotate(-9deg);color:var(--sea)}
 .w8{bottom:20%;right:8%;transform:rotate(7deg);color:var(--clay)}
-footer{font-size:14px;color:var(--muted);padding-top:24px}
+footer{padding-inline:14px;text-wrap:balance;font-size:14px;color:var(--muted);padding-top:24px}
 .action,.second,.answers button{border:1.5px solid var(--ink);padding:13px 25px;min-height:54px;border-radius:4px;transition:background .15s,color .15s}
 .action,.answers button:hover,.second:hover{background:var(--ink);color:var(--paper)}
 .action span{font-size:1.25em;line-height:1;margin-left:14px}
@@ -118,7 +116,6 @@ article h3{margin-top:28px}
  nav{font-size:14px;gap:15px}
  #notes svg{display:none}
  .brand{font-size:19px;gap:2px}
- body:has(.cover) .brand i{font-size:17px}
  .brand img{width:29px;height:29px}
  .cover{min-height:calc(100svh - 59px);padding:30px 0}
  h1{font-size:12.6vw}
@@ -176,7 +173,7 @@ article h3{margin-top:28px}
 
 @media(max-width:590px){
  header{width:94%}
- .brand span,body:has(.cover) .brand i{display:none}
+ .brand span{display:none}
  .brand img{display:block;width:32px;height:32px}
  nav{gap:clamp(10px,4vw,23px);font-size:clamp(13px,3.7vw,15px)}
 }
@@ -478,7 +475,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
 </head>
 <body>
-<header><button class="brand bare" id="home" aria-label="Which Worm? Home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNSAzMEM0IDE4IDEzIDcgMjAgOVMyNiAyMyAxOCAyOFM4IDIyIDE2IDE4UzMwIDI0IDM2IDEyIiBzdHJva2U9IiMwMDY5NjAiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0xMiAzNlEyMSAzOSAyOCAyOVQzOSAyMSIgc3Ryb2tlPSIjYjUzYjE2IiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4K" width="40" height="40" alt=""> <span>Which Worm?</span><i>C. elegans</i></button>
+<header><button class="brand bare" id="home" aria-label="Which Worm? Home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNSAzMEM0IDE4IDEzIDcgMjAgOVMyNiAyMyAxOCAyOFM4IDIyIDE2IDE4UzMwIDI0IDM2IDEyIiBzdHJva2U9IiMwMDY5NjAiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0xMiAzNlEyMSAzOSAyOCAyOVQzOSAyMSIgc3Ryb2tlPSIjYjUzYjE2IiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4K" width="40" height="40" alt=""> <span>Which Worm?</span></button>
 <nav aria-label="Main"><button class="bare" id="explore">Path explorer</button><button class="bare" id="notes"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M2 3 Q6 2 10 5 Q14 2 18 3 V16 Q14 15 10 18 Q6 15 2 16 Z M10 5 V18"/></svg>Field notes</button><button class="bare" id="refs">References</button></nav></header>
 <main id="page" tabindex="-1"></main>
 <noscript>This offline activity needs JavaScript to draw and compare the two maps.</noscript>
@@ -682,7 +679,7 @@ function cover(){
   <figure><canvas id="dish" role="img" aria-label="Drawings of two adult C. elegans facing each other."></canvas>
   <figcaption><span class="w7">Worm 7</span><span class="w8">Worm 8</span></figcaption></figure>
   <button id="begin" class="action">Inspect the path ${arrow}</button>
-  <footer>Brain maps from Witvliet et al., <i>Nature</i> (2021)</footer>`,'cover');
+  <footer><i>C. elegans</i> brain maps from Witvliet et al., <i>Nature</i> (2021)</footer>`,'cover');
   drawPlate($('dish'));$('begin').onclick=begin
 }
 function begin(){round=0;choices=[];deck=cases.slice();puzzle(false)}
