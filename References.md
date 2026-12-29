@@ -6,8 +6,7 @@
 - [Adult synapse annotations](https://github.com/dwitvliet/nature2021/tree/0646af9d25896ae660f97d462eab2d67282f5625/data/synapses), Dataset7_synapses.json and Dataset8_synapses.json. Path counts here are new calculations for the puzzle.
 - Related tools reviewed for context include [OpenWorm Connectome Toolbox](https://openworm.org/ConnectomeToolbox/Comparison/) and [NemaNode](https://www.nemanode.org/).
 - [Fraunces](https://github.com/undercasetype/Fraunces), [DM Sans](https://github.com/googlefonts/dm-fonts) and [Caveat](https://github.com/googlefonts/caveat), SIL Open Font License.
-- OpenAI ChatGPT and Codex helped develop and select the concept, find and analyze the data, implement the interface and illustrations, run checks, and prepare the writing, worksheet and video. All answers come from local calculations. The app uses no AI service at runtime.
-- Interaction references for the design review were [Morrow: After Hours](https://morrow-after-hours.vercel.app/), [Jobpocalypse](https://www.jobpocalypse.live/) and [Wrong Meeting](https://wrong-meeting.vercel.app/). No code, images, characters or audio from these projects were used.
+- ChatGPT and Codex assisted with project development, data analysis and teaching materials. The app calculates answers locally without AI.
 - The demonstration, gallery and worksheet use the original interface. Production tools included Playwright, FFmpeg, Pillow, NumPy, Sharp and ReportLab. The browser app uses vanilla HTML, JavaScript, SVG and Canvas.
 
 ## Finding the sources by hand

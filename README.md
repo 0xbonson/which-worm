@@ -47,7 +47,7 @@ Anatomy cannot establish transmission, and a zero means no matching record in th
 
 ## Credits
 
-Fraunces, DM Sans and Caveat are served locally from the Latin font subsets supplied by Google Fonts. The SIL Open Font License notices are in site/type. Context and comparisons are credited in [References](References.md). OpenAI ChatGPT and Codex assisted with ideation, research, implementation, data analysis, testing, text and media. No external AI call occurs during use.
+Fraunces, DM Sans and Caveat are served locally from the Latin font subsets supplied by Google Fonts. The SIL Open Font License notices are in site/type. Context and comparisons are credited in [References](References.md). ChatGPT and Codex assisted with project development, data analysis and teaching materials. The app calculates answers locally without AI.
 
 ## Checking the label shuffle
 
