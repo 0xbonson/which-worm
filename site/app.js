@@ -80,7 +80,7 @@ function enableComparison(){
 
 let stage='home',round=0,choices=[],deck=[],explorer,back,minimum=1,selected;
 function paint(html,surface){
-  stage=surface;page.className=surface;page.innerHTML=html;
+  stage=surface;page.className=surface;page.innerHTML=(surface==='cover'?'':'<h1 class="sr">Which Worm?</h1>')+html;
   page.focus({preventScroll:true});window.scrollTo(0,0);
   $('explore').textContent=stage==='lab'?(deck.length?'Back to puzzle':'Back to start'):'Path explorer'
 }
