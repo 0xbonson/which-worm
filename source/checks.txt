@@ -1,0 +1,32 @@
+Which Worm? Local verification on 29 December 2026
+
+The archive was extracted into a fresh folder. The following browser checks ran
+on both site/index.html and Which-Worm.html with Playwright driving local Chrome.
+Device sizes are viewport emulations, not tests on physical phones.
+
+PASS  All six browser totals and four mutually exclusive categories equal independent Python set enumeration.
+PASS  5319 derived target positions verified against Dataset7.
+PASS  5762 derived target positions verified against Dataset8.
+PASS  Keyboard start, split, field notes, Escape.
+PASS  Export verified for 29,785 rows, all classifiers, complete example and distinct neurons. Minimum 3 and 5 transitions preserve selected path.
+PASS  Wrong answer, lab return including final feedback, score, full replay, random four paths.
+PASS  320 × 640 guided run and horizontal overflow checks.
+PASS  375 × 667 guided run and horizontal overflow checks.
+PASS  390 × 844 guided run and horizontal overflow checks.
+PASS  768 × 1024 guided run and horizontal overflow checks.
+PASS  1024 × 768 guided run and horizontal overflow checks.
+PASS  1366 × 768 guided run and horizontal overflow checks.
+PASS  1440 × 900 guided run and horizontal overflow checks.
+PASS  1920 × 1080 guided run and horizontal overflow checks.
+PASS  Offline References from navigation and Field notes, full-text link, close and return at all eight sizes.
+PASS  No browser exceptions or HTTP requests during offline test.
+PASS  Bonus case ADAR through RIMR to SAAVR, both at five, neither at six, reset to custom path and back to results.
+PASS  Offline recount from the two original hash-checked data files regenerated identical pair indices and CSV files.
+PASS  Independent Python verification of 100 rows in changes.csv.
+PASS  Full 57-second walkthrough decoded, 1920x1080 H.264, 30 fps, 1,710 frames with AAC effects.
+
+PASS  Label shuffle in puzzle and presentation at three widths. An unchanged label sequence returns 4,135. The two original maps stay intact.
+PASS  Twenty sampling runs in the presentation and local material links.
+
+These are engineering checks. No user study, live deployment, clinical validation
+or effectiveness test is implied.

@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:04,000
+Can two real connections make a path that neither worm has?
+
+2
+00:00:04,000 --> 00:00:08,000
+These arrows come from two published worm brain maps.
+
+3
+00:00:08,000 --> 00:00:13,000
+Read across. Worm 7 has the first step. Worm 8 has the second.
+
+4
+00:00:13,000 --> 00:00:16,500
+Neither map contains the whole path.
+
+5
+00:00:16,500 --> 00:00:21,000
+Change one letter. RICL is a different middle neuron.
+
+6
+00:00:21,000 --> 00:00:24,000
+This time, both worms have both steps.
+
+7
+00:00:24,000 --> 00:00:29,000
+Try this one. Which row has no gaps?
+
+8
+00:00:29,000 --> 00:00:33,000
+Worm 8. Just one record supports that last arrow.
+
+9
+00:00:33,000 --> 00:00:38,500
+Of 29,785 paths in the merged map, 4,135 appear only after pooling.
+
+10
+00:00:38,500 --> 00:00:42,500
+One last puzzle. With a minimum of five, both worms have this path.
+
+11
+00:00:42,500 --> 00:00:47,000
+At six, neither does. Each worm loses a different arrow.
+
+12
+00:00:47,000 --> 00:00:52,000
+Check any arrow against the entries in the two source files.
+
+13
+00:00:52,000 --> 00:00:57,000
+Before citing a path, check who has both steps.
+
